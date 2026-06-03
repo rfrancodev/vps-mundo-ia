@@ -1,0 +1,33 @@
+# Environment
+.env
+.env.*
+
+# Logs
+logs/
+*.log
+
+# Backups
+backups/
+*.sql
+*.dump
+*.tar.gz
+
+# Docker
+data/
+volumes/
+
+# Ollama
+ollama/
+
+# PostgreSQL
+postgres-data/
+
+# MacOS
+.DS_Store
+
+# VSCode
+.vscode/
+
+# Temporary
+tmp/
+temp/
